@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/volumevisualizer/', // Matches your GitHub repository name
+  base: '/volumevisualizer/', // Important for GitHub Pages
 });
