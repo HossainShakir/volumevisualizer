@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3D Prism Builder</title>
+  <script type="module" crossorigin src="/volumevisualizer/assets/index-UjzMiB3w.js"></script>
+  <link rel="stylesheet" crossorigin href="/volumevisualizer/assets/index-DCXsgBtC.css">
+</head>
+<body>
+  <div id="controls">
+    <button id="spinBtn">Spin</button>
+    <button id="stopSpinBtn">Stop Spin</button>
+    <button id="randomBtn">Random</button>
+    <button id="resetBtn">Reset</button>
+    <br><br>
+      Row: <input type="range" id="rowSlider" min="1" max="10" value="1"> <span id="rowValue">1</span>
+    <br>
+      Column: <input type="range" id="colSlider" min="1" max="10" value="1"> <span id="colValue">1</span>
+    <br>
+      Layer: <input type="range" id="layerSlider" min="1" max="10" value="1"> <span id="layerValue">1</span>
+    <br>
+    <p id="info"></p>
+  </div>
+  <div id="canvas-container"></div>
+
+</body>
+</html>
