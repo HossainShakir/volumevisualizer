@@ -8,7 +8,7 @@ let cubes = [];
 let cubeEdges = [];
 let spinning = false;
 
-const MAX_SLIDER = 20; // Maximum slider value to allow cubes outside prism
+const MAX_SLIDER = 10; // Maximum slider value to allow cubes outside prism
 const container = document.getElementById('canvas-container');
 
 init();
@@ -30,7 +30,7 @@ function init() {
     const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
     scene.add(ambientLight);
     const pointLight = new THREE.PointLight(0xffffff, 1);
-    pointLight.position.set(10, 10, 10);
+    pointLight.position.set(20, 20, 20);
     scene.add(pointLight);
 
     createRandomPrism();
